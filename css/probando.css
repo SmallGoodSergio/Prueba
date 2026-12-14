@@ -24,3 +24,29 @@ h1 {
 
 
 }
+
+table, tr, th, td {
+
+   border:2px;
+   border-style: solid;
+   border-collapse: collapse;
+
+   padding: 10px;
+
+}   
+
+
+article{
+
+  column-count: 3;
+  column-gap: 21px;
+
+}
+
+.articulo {
+
+       margin-top: 0px;
+
+       margin-bottom: 12px;
+
+    }
